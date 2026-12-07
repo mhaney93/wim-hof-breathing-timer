@@ -705,7 +705,7 @@ function setMode(key) {
 // Entries live in localStorage as [{t: epoch ms, secs: hold seconds, left: seconds remaining when stopped}]. Rendered only
 // on load, when a hold is logged, and when the tab becomes visible, never per tick.
 const LOG_KEY = 'wimhofHoldLog';
-const LOG_DAYS = 7;
+const LOG_DAYS = 30; // keep in step with KEEP_MS in api/log.js, or older synced holds vanish and the fallback shows nothing
 const HOLD_TARGET = 135; // Wim Hof hold length in seconds
 
 function loadLog() {

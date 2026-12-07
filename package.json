@@ -2,5 +2,10 @@
   "name": "wim-hof-breathing-timer",
   "private": true,
   "type": "module",
-  "dependencies": { "@vercel/blob": "^2.9.0" }
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
 }
