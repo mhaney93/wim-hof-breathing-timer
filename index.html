@@ -283,6 +283,21 @@
         .log-compare { display: flex; justify-content: space-around; text-align: center; }
         .log-compare b { display: block; font-size: 1.2rem; font-weight: 300; color: #e2e8f0; margin-top: 4px; }
 
+        /* Phones: fit every tab on one screen without scrolling */
+        @media (max-width: 480px) {
+            body { min-height: 100vh; min-height: 100dvh; }
+            .app { gap: 12px; padding: 12px 20px; }
+            h1 { font-size: 1rem; letter-spacing: 6px; }
+            .phases { gap: 20px; }
+            .phase-item { gap: 6px; }
+            .circle-wrap { zoom: 0.8; }
+            .info { min-height: 96px; gap: 4px; }
+            .phase-name { font-size: 1.9rem; }
+            .timer-num { font-size: 3.8rem; }
+            button { padding: 12px 36px; }
+            .log { padding-top: 12px; gap: 8px; }
+        }
+
         .hidden { display: none !important; }
     </style>
 </head>
